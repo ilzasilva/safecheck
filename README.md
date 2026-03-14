@@ -1,6 +1,3 @@
-# safecheck
-Primeira versão do SafeCheck: Diagnóstico de EPIs
-
 # SafeCheck-Java 🛡️💻
 
 ## 📌 Sobre o Projeto
